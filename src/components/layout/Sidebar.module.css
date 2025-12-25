@@ -1,0 +1,64 @@
+.sidebar {
+    width: 260px;
+    background-color: var(--bg-sidebar);
+    color: var(--text-on-dark);
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.header {
+    padding: var(--spacing-md);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    font-weight: bold;
+    font-size: 18px;
+    color: var(--text-on-dark-active);
+}
+
+.section {
+    padding: var(--spacing-md) 0;
+}
+
+.sectionTitle {
+    padding: 0 var(--spacing-md);
+    font-size: 13px;
+    opacity: 0.7;
+    margin-bottom: var(--spacing-xs);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.channelList {
+    list-style: none;
+}
+
+.channelItem {
+    padding: 4px var(--spacing-md);
+    margin: 0 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    color: var(--text-on-dark);
+    opacity: 0.8;
+    transition: background-color 0.2s;
+}
+
+.channelItem:hover {
+    background-color: var(--bg-sidebar-hover);
+    opacity: 1;
+}
+
+.channelItemActive {
+    background-color: var(--accent-color);
+    color: #fff;
+    opacity: 1;
+}
+
+.channelIcon {
+    margin-right: 8px;
+    width: 16px;
+    height: 16px;
+}

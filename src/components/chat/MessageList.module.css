@@ -1,0 +1,58 @@
+.list {
+    flex: 1;
+    overflow-y: auto;
+    padding: var(--spacing-md);
+    display: flex;
+    flex-direction: column;
+}
+
+.message {
+    display: flex;
+    margin-bottom: 8px;
+    /* Slack is compact */
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.message:hover {
+    background-color: var(--bg-message-hover);
+    /* Hover effect like Slack */
+}
+
+.avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 4px;
+    /* Slack square-ish rounded avatars */
+    background-color: #ddd;
+    margin-right: var(--spacing-sm);
+    flex-shrink: 0;
+}
+
+.content {
+    flex: 1;
+    min-width: 0;
+}
+
+.messageHeader {
+    display: flex;
+    align-items: baseline;
+    margin-bottom: 4px;
+}
+
+.sender {
+    font-weight: 900;
+    margin-right: 8px;
+    color: var(--text-primary);
+}
+
+.timestamp {
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.body {
+    color: var(--text-primary);
+    line-height: 1.4;
+    white-space: pre-wrap;
+}
